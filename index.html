@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EcoKids — Home</title>
+  <style>
+    :root{
+      --bg:#0b1020; --panel:#071226; --accent:#7ee787; --accent2:#66d0ff; --text:#e8f5ff; --muted:#9fb4c9;
+      --radius:12px; --gap:14px; --maxw:980px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,var(--bg),#07192a);height: 100vh; color:var(--text);display:flex;justify-content:center;padding:20px}
+    .wrap{width:100%;max-width:var(--maxw)}
+    header{display:flex;align-items:center;gap:12px}
+    .logo{display:flex;align-items:center;gap:10px}
+    .icon{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:900;color:#032;box-shadow:0 8px 24px rgba(0,0,0,0.4)}
+    h1{margin:8px 0 0;font-size:22px}
+    p.lead{color:var(--muted)}
+    nav{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+    a.card{display:block;padding:16px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));text-decoration:none;color:var(--text);box-shadow:0 6px 18px rgba(2,6,12,0.6)}
+    a.card svg{width:40px;height:40px;margin-bottom:8px}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    @media (max-width:600px){h1{font-size:18px}.icon{width:48px;height:48px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <div class="icon">EK</div>
+        <div>
+          <h1>Adam — for kids</h1>
+          <div class="lead">A playful spacey theme to teach kids about Earth</div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <nav>
+        <a class="card" href="./topic.html">
+          <!-- Planet icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden>
+            <circle cx="12" cy="12" r="8" stroke-linecap="round" stroke-linejoin="round"></circle>
+            <path d="M2 12h20" stroke-linecap="round"></path>
+          </svg>
+          <div><strong>Why Environment Matters</strong></div>
+          <div style="color:var(--muted);font-size:13px">Learn why Earth is important</div>
+        </a>
+
+        <a class="card" href="./protect.html">
+          <!-- Shield/tree icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M12 2v10" stroke-linecap="round"/>
+            <path d="M8 12l4-4 4 4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 20s4-4 9-4 9 4 9 4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div><strong>How to Protect</strong></div>
+          <div style="color:var(--muted);font-size:13px">Easy steps kids can do</div>
+        </a>
+
+
+        <a class="card" href="./summary.html">
+          <!-- Star icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M12 2l2.6 6.6L21 10l-5 3.6L17.2 21 12 17.8 6.8 21 8 13.6 3 10l6.4-1.4L12 2z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div><strong>Final Message</strong></div>
+          <div style="color:var(--muted);font-size:13px">Encouraging closing words</div>
+        </a>
+      </nav>
+    </main>
+
+    <footer>
+      © <span id="y"></span> Adam — Environment
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

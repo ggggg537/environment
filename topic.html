@@ -1,0 +1,45 @@
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Why Environment Matters</title>
+  <style>
+    :root{--bg:#07192a;--card:#071226;--accent:#66d0ff;--text:#e8f5ff;--muted:#9fb4c9}
+    body{margin:0;font-family:system-ui;background:linear-gradient(180deg,var(--bg),#042134);color:var(--text);height: 100vh; display:flex;justify-content:center;padding:20px}
+    .wrap{max-width:900px;width:100%}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:12px}
+    h1{margin:0 0 8px}
+    .grid{display:grid;grid-template-columns:1fr 300px;gap:12px}
+    .icon{width:80px;height:80px;background:linear-gradient(135deg,var(--accent),#7ee787);border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800}
+    @media (max-width:720px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a href="./index.html" style="color:var(--muted);text-decoration:none;">⬅ Back</a>
+    <div class="card" style="margin-top:12px">
+      <div class="grid">
+        <div>
+          <h1>Why the Environment is Important</h1>
+          <p>Our planet gives us everything: air, water, food, and homes for animals and plants. Keeping it healthy means we stay healthy too.</p>
+          <h3>Things that matter most</h3>
+          <ul>
+            <li>Clean air — trees make oxygen.</li>
+            <li>Clean water — life needs water.</li>
+            <li>Healthy soil — for food and plants.</li>
+            <li>Biodiversity — many animals and plants help each other survive.</li>
+          </ul>
+        </div>
+        <aside style="text-align:center">
+          <div class="icon">🌌</div>
+          <p style="color:var(--muted)">Imagine Earth like a spaceship — we all live here and must take care of it.</p>
+        </aside>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
